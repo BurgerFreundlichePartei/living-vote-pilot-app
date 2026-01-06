@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Living Vote Pilot</title>
+</head>
+<body>
+  <h1>Living Vote — Pilot</h1>
+
+  <section>
+    <button id="btnIssue">Token ausstellen</button>
+    <p><b>Token:</b> <span id="token"></span></p>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Profil</h2>
+    <label>Token: <input id="tokenInput" size="50" /></label>
+    <button id="btnLoad">Laden</button>
+
+    <h3>Statements</h3>
+    <p>Ein Statement = topic + value</p>
+    <label>Topic: <input id="topic" /></label>
+    <label>Value: <input id="value" /></label>
+    <button id="btnAdd">Hinzufügen</button>
+
+    <pre id="profileOut"></pre>
+
+    <button id="btnSave">Speichern</button>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Aggregation</h2>
+    <button id="btnAgg">Neu laden</button>
+    <pre id="aggOut"></pre>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
